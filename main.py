@@ -30,5 +30,5 @@ for i in range(len(points)):
         if distance > max_distance:
             max_distance = distance
 
-print("Number of atoms in chain A:", len(points))
-print("Maximum distance in chain A:", max_distance)
+print("number of atoms in chain A:", len(points))
+print("maximum distence in chain A:", max_distance)
